@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**cesar-g-ramos/cesar-g-ramos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<h1 align="center">
+  Hi, I'm Julio Gonzalez 
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<h2 align=center  style="border-bottom: none;">About Me</h2>
+
+<!--Intro start-->
+
+<div align="center">
+<h3>🚀systems engineering Student | AI Engineer & Backend Developer </h3> 
+</div>
+
+- 🤖 **Current Focus:** Designing and implementing autonomous agent architectures (n8n, Mastra, Hermes Server) and integrating LLMs using tool-calling and Model Context Protocols (MCP).
+    
+- ⚙️ **Backend:** Developing robust, production-ready, and fully documented web services using **Python (Flask)** and **Java (Spring Boot 3)**.
+    
+- 🐧 **Infrastructure:** Setting up Linux/Ubuntu server environments, containerizing applications with Docker, and managing secure environment configuration.
+
+---
+
+<h2 align=center  style="border-bottom: none;">🛠️ Tech Stack</h2>
+
+<!--tech stack icons-->
+
+
+---
+<h2 align=center  style="border-bottom: none;">🛠️ Tech Stack</h2>
