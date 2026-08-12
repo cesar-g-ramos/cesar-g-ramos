@@ -28,4 +28,10 @@
 
 
 ---
-<h2 align=center  style="border-bottom: none;">🛠️ Tech Stack</h2>
+<h2 align=center  style="border-bottom: none;"> Profile Statistics</h2>
+
+<div align=center>
+  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35" align=center> 
+<br>
+</div>
+
